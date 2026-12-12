@@ -1,1 +1,0 @@
-Hello teacher, my name is Hieu, one of transfered students from Troy. 
