@@ -23,3 +23,22 @@ int main(){
     }
     return 0;
 }
+
+void Ex1(){
+    int test[5];
+    cout << "One element: " << sizeof(test[0]) << "bytes\n";
+    cout << "Whole array: " << sizeof(test) << "bytes\n";
+    cout << "Elements: " << sizeof(test) / sizeof(test[0]) << endl;
+}
+
+void Ex2(){
+    const int SIZE = 5;
+    int num[SIZE];
+    for (int i = 0; i < SIZE; i++){
+        num[i] = i + 1;
+    }
+
+    for (int i = 0; i < SIZE; i++){
+        cout << num[i] << " ";
+    }
+}
