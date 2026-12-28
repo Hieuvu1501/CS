@@ -25,10 +25,15 @@ int main(){
 }
 
 void Ex1(){
-    int test[5];
-    cout << "One element: " << sizeof(test[0]) << "bytes\n";
-    cout << "Whole array: " << sizeof(test) << "bytes\n";
-    cout << "Elements: " << sizeof(test) / sizeof(test[0]) << endl;
+    int m[3][3] = { {1, 2},
+                    {4},
+                    {7, 8, 9}};
+    for (int r = 0; r < 3; r++){
+        for (int c = 0; c < 3; c++){
+            cout << m[r][c] << " ";
+        }
+        cout << endl;
+    }
 }
 
 void Ex2(){
