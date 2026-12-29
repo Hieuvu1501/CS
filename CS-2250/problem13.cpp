@@ -12,7 +12,6 @@ Fraction Sub(const Fraction &a, const Fraction &b);
 Fraction Mul(const Fraction &a, const Fraction &b);
 Fraction Div(const Fraction &a, const Fraction &b);
 
-
 int main(){
     Fraction f, f2, result;
     cout << "enter numerator and denominator: ";
@@ -20,13 +19,19 @@ int main(){
     if (f.den == 0){
     cout << "Denominator cannot be 0." << endl;
     return 0;
-}
-
+    }
     int choice;
     cout << "enter choice: " << endl << "1.Sim 2.Add 3.Sub 4.Mul 5.Div 0.Exit: ";
     cin >> choice;
     switch (choice) {
-        case 1:  Sim(f); cout << f.num << "/" << f.den << endl; break;
+        case 1:  
+            Sim(f); 
+            if (f.num == 0){
+                cout << "0"; 
+                break;
+            }
+            cout << f.num << "/" << f.den << endl; 
+            break;
         case 2:
             cout << "enter second fraction: ";
             cin >> f2.num >> f2.den;
@@ -35,6 +40,10 @@ int main(){
                 break;
             }
             result = Add(f, f2);
+            if (result.num == 0){
+                cout << "0"; 
+                break;
+            }
             cout << result.num << "/" << result.den << endl;
             break;
         
@@ -46,6 +55,10 @@ int main(){
                 break;
             }
             result = Sub(f, f2);
+            if (result.num == 0){
+                cout << "0"; 
+                break;
+            }
             cout << result.num << "/" << result.den << endl;
             break;
         case 4:
@@ -56,6 +69,10 @@ int main(){
                 break;
             }
             result = Mul(f, f2);
+            if (result.num == 0){
+                cout << "0"; 
+                break;
+            }
             cout << result.num << "/" << result.den << endl;
             break;
         case 5:
@@ -66,6 +83,10 @@ int main(){
                 break;
             }
             result = Div(f, f2);
+            if (result.num == 0){
+                cout << "0"; 
+                break;
+            }
             cout << result.num << "/" << result.den << endl;
             break;
 
