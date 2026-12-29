@@ -7,14 +7,14 @@ struct Fraction{
 };
 
 void Sim(Fraction &f);
-// void Add();
-// void Sub();
-// void Mul();
-// void Div();
+Fraction Add(const Fraction &a, const Fraction &b);
+Fraction Sub(const Fraction &a, const Fraction &b);
+Fraction Mul(const Fraction &a, const Fraction &b);
+Fraction Div(const Fraction &a, const Fraction &b);
 
 
 int main(){
-    Fraction f;
+    Fraction f, f2, result;
     cout << "enter numerator and denominator: ";
     cin >> f.num >> f.den;
 
@@ -23,10 +23,32 @@ int main(){
     cin >> choice;
     switch (choice) {
         case 1:  Sim(f); cout << f.num << "/" << f.den << endl; break;
-        // case 2:  Add(); break;
-        // case 3:  Sub(); break;
-        // case 4:  Mul(); break;
-        // case 5:  Div(); break;
+        case 2:
+            cout << "enter second fraction: ";
+            cin >> f2.num >> f2.den;
+            result = Add(f, f2);
+            cout << result.num << "/" << result.den << endl;
+            break;
+        
+        case 3:
+            cout << "enter second fraction: ";
+            cin >> f2.num >> f2.den;
+            result = Sub(f, f2);
+            cout << result.num << "/" << result.den << endl;
+            break;
+        case 4:
+            cout << "enter second fraction: ";
+            cin >> f2.num >> f2.den;
+            result = Mul(f, f2);
+            cout << result.num << "/" << result.den << endl;
+            break;
+        case 5:
+            cout << "enter second fraction: ";
+            cin >> f2.num >> f2.den;
+            result = Mul(f, f2);
+            cout << result.num << "/" << result.den << endl;
+            break;
+
 
         case 0:  cout << "Goodbye!" << endl; break;
         default: cout << "Invalid choice." << endl; break;
@@ -56,3 +78,34 @@ void Sim(Fraction &f){
     }
 }
 
+Fraction Add(const Fraction &a, const Fraction &b){
+    Fraction result;
+    result.num = a.num * b.den + b.num * a.den;
+    result.den = a.den * b.den;
+    Sim(result);
+    return result;
+}
+
+Fraction Sub(const Fraction &a, const Fraction &b){
+    Fraction result;
+    result.num = a.num * b.den - b.num * a.den;
+    result.den = a.den * b.den;
+    Sim(result);
+    return result;
+}
+
+Fraction Mul(const Fraction &a, const Fraction &b){
+    Fraction result;
+    result.num = a.num * a.num;
+    result.den = a.den * b.den;
+    Sim(result);
+    return result;
+}
+
+Fraction Mul(const Fraction &a, const Fraction &b){
+    Fraction result;
+    result.num = a.num * b.den;
+    result.den = a.den * b.num;
+    Sim(result);
+    return result;
+}
