@@ -44,8 +44,8 @@ void Ex1(){
 
     for (int i = 0; i < n; i++) {
         for (int j = 0; j < n; j++) {
-            if (i == j)
-                cout << a[i][j];
+            if (i == j || i + j == n - 1)
+                cout << a[i][j] << "\t";
             else
                 cout << "\t";
         }
