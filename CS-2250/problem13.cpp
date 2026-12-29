@@ -30,6 +30,10 @@ int main(){
                 cout << "0"; 
                 break;
             }
+            if (f.den == 1){
+                cout << f.num;
+                break;
+            }
             cout << f.num << "/" << f.den << endl; 
             break;
         case 2:
@@ -42,6 +46,10 @@ int main(){
             result = Add(f, f2);
             if (result.num == 0){
                 cout << "0"; 
+                break;
+            }
+            if (result.den == 1){
+                cout << result.num;
                 break;
             }
             cout << result.num << "/" << result.den << endl;
@@ -59,6 +67,10 @@ int main(){
                 cout << "0"; 
                 break;
             }
+            if (result.den == 1){
+                cout << result.num;
+                break;
+            }
             cout << result.num << "/" << result.den << endl;
             break;
         case 4:
@@ -73,6 +85,10 @@ int main(){
                 cout << "0"; 
                 break;
             }
+            if (result.den == 1){
+                cout << result.num;
+                break;
+            }
             cout << result.num << "/" << result.den << endl;
             break;
         case 5:
@@ -85,6 +101,10 @@ int main(){
             result = Div(f, f2);
             if (result.num == 0){
                 cout << "0"; 
+                break;
+            }
+            if (result.den == 1){
+                cout << result.num;
                 break;
             }
             cout << result.num << "/" << result.den << endl;
