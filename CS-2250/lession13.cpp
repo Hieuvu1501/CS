@@ -68,3 +68,6 @@ void Ex2(){
     cout << e.title << " " << e.when.month << "/" << e.when.year << " " << e.seats << endl;
 }
 
+void Ex3(){
+    
+}
