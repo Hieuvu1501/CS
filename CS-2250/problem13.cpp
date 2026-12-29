@@ -14,11 +14,15 @@ void Sim(Fraction &f);
 
 
 int main(){
+    Fraction f;
+    cout << "enter numerator and denominator: ";
+    cin >> f.num >> f.den;
+
     int choice;
-    cout << "enter Ex: ";
+    cout << "enter choice: " << endl << "1.Sim 2.Add 3.Sub 4.Mul 5.Div 0.Exit: ";
     cin >> choice;
     switch (choice) {
-        case 1:  Sim(); break;
+        case 1:  Sim(f); cout << f.num << "/" << f.den << endl; break;
         // case 2:  Add(); break;
         // case 3:  Sub(); break;
         // case 4:  Mul(); break;
