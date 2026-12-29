@@ -32,7 +32,17 @@ struct Student{
 };
 
 void Ex1(){
-    Student bill;
+    Student stu1;
+    cout << "enter student 1's studentID: ";
+    cin >> stu1.studentID;
+    cin.ignore();
+    cout << "enter student 1's name: ";
+    getline(cin, stu1.name);
+    stu1.yearInSchool = 2;
+    stu1.gpa = 3.75;
+
+    if (stu1.gpa >= 3.6)
+        cout << stu1.name << " has honors";
 }
 
 void Ex2(){
