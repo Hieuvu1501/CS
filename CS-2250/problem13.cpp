@@ -96,13 +96,13 @@ Fraction Sub(const Fraction &a, const Fraction &b){
 
 Fraction Mul(const Fraction &a, const Fraction &b){
     Fraction result;
-    result.num = a.num * a.num;
+    result.num = a.num * b.num;
     result.den = a.den * b.den;
     Sim(result);
     return result;
 }
 
-Fraction Mul(const Fraction &a, const Fraction &b){
+Fraction Div(const Fraction &a, const Fraction &b){
     Fraction result;
     result.num = a.num * b.den;
     result.den = a.den * b.num;
