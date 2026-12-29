@@ -64,3 +64,4 @@ void Ex2(){
         cout << num[i] << " ";
     }
 }
+
