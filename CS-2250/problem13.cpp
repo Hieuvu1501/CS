@@ -45,7 +45,7 @@ int main(){
         case 5:
             cout << "enter second fraction: ";
             cin >> f2.num >> f2.den;
-            result = Mul(f, f2);
+            result = Div(f, f2);
             cout << result.num << "/" << result.den << endl;
             break;
 
