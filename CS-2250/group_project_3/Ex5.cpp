@@ -12,12 +12,13 @@ int main(){
     }
     int arr[10][10];
     for (int i = 0; i < n; i++){
-        cout << "enter row " << i << ": ";
+        cout << "enter row " << i + 1 << ": ";
         for (int j = 0; j < n; j++){
             cin >> arr[i][j];
         }
     }
     cout << "Diagonal sum = " << diagonalSum(arr, n) << endl;
+    transPose(arr, n);
     for (int i = 0; i < n; i++){
         for (int j= 0; j < n; j++) {
             cout << arr[i][j] << " ";
