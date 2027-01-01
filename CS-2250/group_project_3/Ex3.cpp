@@ -30,3 +30,15 @@ int findMin(int arr[], int x){
     return min;
 }
 
+int findMax(int arr[], int x){
+    int max = arr[0];
+    for (int i = 1; i < x; i++){
+        if (arr[i] < max)
+            max = arr[i];
+    }
+    return max;
+}
+
+int findAverage(int arr[], int x){
+    
+}
