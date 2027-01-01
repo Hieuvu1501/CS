@@ -3,7 +3,6 @@
 
 using namespace std;
 
-int GCD(int x, int y);
 bool isPrime(int n);
 void Swap(int &a, int &b);
 
@@ -22,7 +21,17 @@ int main(){
 
 void Swap(int &a, int &b){
     int temp = 0;
-    a = temp;
-    b = a;
-    temp = b;
+    temp = a;
+    a = b;
+    b = temp;
+}
+
+bool isPrime(int n){
+    if (n < 2)
+        return false;
+    for (int i = 2; i * i <= n; i++){
+        if (n % i == 0)
+            return false;
+    }
+    return true;
 }
