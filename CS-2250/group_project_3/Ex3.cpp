@@ -4,7 +4,7 @@ using namespace std;
 
 int findMin(int arr[], int x);
 int findMax(int arr[], int x);
-int findAverage(int arr[], int x);
+double findAverage(int arr[], int x);
 int aboveAverage(int arr[], int x, double average);
 
 int main(){
@@ -39,7 +39,7 @@ int findMax(int arr[], int x){
     return max;
 }
 
-int findAverage(int arr[], int x){
+double findAverage(int arr[], int x){
     int sum = 0;
     for (int i = 0; i < x; i++)
         sum += arr[i];
@@ -47,5 +47,10 @@ int findAverage(int arr[], int x){
 }
 
 int aboveAverage(int arr[], int x, double average){
-
+    int count = 0;
+    for (int i = 0; i < x; i++) {
+        if (arr[i] > average)
+            count += 1;
+    }
+    return count;
 }
