@@ -1,8 +1,8 @@
 #include <iostream>
 using namespace std;
 
-int diagonalSum(int arr[][n], int n);
-int transPose(int arr[][n], int n);
+int diagonalSum(int arr[][10], int n);
+void transPose(int arr[][10], int n);
 
 int main(){
     int n = -1;
@@ -10,27 +10,34 @@ int main(){
         cout << "enter n: ";
         cin >> n;
     }
-    int arr[n][n];
+    int arr[10][10];
     for (int i = 0; i < n; i++){
         cout << "enter " << i << "row: ";
         for (int j = 0; j < n; j++){
             cin >> arr[i][j];
         }
     }
-    cout << "Diagonal sum = " << diagonalSum(arr[n][n], n) << endl;
-    cout << transPose(arr[n][n], n);
+    cout << "Diagonal sum = " << diagonalSum(arr, n) << endl;
 }
 
-int diagonalSum(int arr[][], int n){
+int diagonalSum(int arr[][10], int n){
     int sum = 0;
     for (int i = 0; i < n; i++){
         for (int j = 0; j < n; j++){
-            if (i = j)
+            if (i == j)
                 sum += arr[i][j];
         }
     }
+    return sum;
 }
 
-int transPose(int arr[], int n){
-
+void transPose(int arr[][10], int n){
+    int temp = 0;
+    for (int i = 0; i < n; i++){
+        for (int j = 0; j < n; j++){
+            temp = arr[i][j];
+            arr[i][j] = arr[j][i];
+            arr[j][i] = temp;
+        }
+    }
 }
