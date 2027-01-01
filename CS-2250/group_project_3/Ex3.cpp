@@ -33,12 +33,19 @@ int findMin(int arr[], int x){
 int findMax(int arr[], int x){
     int max = arr[0];
     for (int i = 1; i < x; i++){
-        if (arr[i] < max)
+        if (arr[i] > max)
             max = arr[i];
     }
     return max;
 }
 
 int findAverage(int arr[], int x){
-    
+    int sum = 0;
+    for (int i = 0; i < x; i++)
+        sum += arr[i];
+    return sum / x;
+}
+
+int aboveAverage(int arr[], int x, double average){
+
 }
