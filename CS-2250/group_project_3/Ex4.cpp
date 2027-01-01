@@ -6,13 +6,15 @@ int removeDuplicates(int arr[], int n);
 
 int main(){
     int n; 
-    int arr[n];
     cout << "enter n: ";
     cin >> n;
+    int arr[n];
     cout << "enter numbers: ";
     for (int i = 0; i < n; i++)
         cin >> arr[i];
-    cout << removeDuplicates(arr, n);
+    int newSize = removeDuplicates(arr, n);
+    for (int i = 0; i < newSize; i++)
+        cout << arr[i] << " ";
 }
 
 int removeDuplicates(int arr[], int n){
