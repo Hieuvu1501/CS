@@ -23,6 +23,7 @@ int main(){
     inputList(list, n);
     displayList(list, n);
     findStudent(list, n);
+    cout << "Sorted: ";
     sortStudent(list, n);
     for (int i = 0; i < n; i++){
         cout << list[i].name << ",  ";
@@ -49,9 +50,9 @@ void findStudent(Student list[], int n) {
     for (int i = 0; i < n; i++) {
         if (list[i].ID == id)
             cout << list[i].ID << " " << list[i].name << " " << list[i].GPA << endl;
-        else
-            cout << "no student with that ID";
+            return;
     }
+    cout << "no student with that ID" << endl;
 }
 
 void sortStudent(Student list[], int n) {
