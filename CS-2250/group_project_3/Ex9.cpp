@@ -30,8 +30,8 @@ int main(){
 }
 
 void inputList(Student list[], int n) {
+    cout << "enter ID, name, GPA: ";
     for (int i = 0; i < n; i++) {
-        cout << "enter ID, name, GPA: ";
         cin >> list[i].ID >> list[i].name >> list[i].GPA;
     }
 }
