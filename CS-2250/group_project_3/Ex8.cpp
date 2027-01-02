@@ -52,7 +52,7 @@ Complex multiply(Complex a, Complex b) {
 }
 
 double magnitude(Complex z){
-    int result = 0;
+    double result = 0;
     result += pow(z.real, 2);
     result += pow(z.imag, 2);
     return sqrt(result);
