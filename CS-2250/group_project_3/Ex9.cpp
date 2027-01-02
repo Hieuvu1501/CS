@@ -48,9 +48,10 @@ void findStudent(Student list[], int n) {
     cout << "enter ID: ";
     cin >> id;
     for (int i = 0; i < n; i++) {
-        if (list[i].ID == id)
+        if (list[i].ID == id){
             cout << list[i].ID << " " << list[i].name << " " << list[i].GPA << endl;
             return;
+        }
     }
     cout << "no student with that ID" << endl;
 }
@@ -61,7 +62,7 @@ void sortStudent(Student list[], int n) {
             if (list[j].GPA < list[j + 1].GPA){
                 Student temp = list[j];
                 list[j] = list[j + 1];
-                list [j + 1] = list[j];
+                list [j + 1] = temp;
             }
         }
     }
