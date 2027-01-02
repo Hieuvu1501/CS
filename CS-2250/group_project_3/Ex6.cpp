@@ -6,10 +6,11 @@ void multiplyMatrix(int A[][MAX], int B[][MAX], int C[][MAX], int m, int n, int 
 
 int main(){
     int m, n = -1, p = -1;
-    while (n < 0 || n > 10 || p < 0 || p > 10 || m < 0 || m > 10){
+    while (n < 1 || n > 10 || p < 1 || p > 10 || m < 1 || m > 10){
         cout << "m x n multiply with n x p: ";
         cin >> m >> n >> p;
     }
+
     int A[MAX][MAX];
     int B[MAX][MAX];
     int C[MAX][MAX];
@@ -17,11 +18,24 @@ int main(){
     cout << "enter A: " << endl;
     for (int i = 0; i < m; i++){
         for (int j = 0; j < n; j++)
-        cin >> A[i][j];
+            cin >> A[i][j];
     }
-    void multiplyMatrix(A, B, C, m, n, p);
-    cout << "C (" << n << " x " << p << ")" << endl;
-    
+
+    cout << "enter B: " << endl;
+    for (int i = 0; i < n; i++){
+        for (int j = 0; j < p; j++)
+        cin >> B[i][j];
+    }
+
+    multiplyMatrix(A, B, C, m, n, p);
+
+    cout << "C (" << m << " x " << p << ")" << endl;
+    for (int i = 0; i < m; i++) {
+        for (int j = 0; j < p; j++) {
+            cout << C[i][j] << " ";
+        }
+        cout << endl;
+    }
 
 }
 
